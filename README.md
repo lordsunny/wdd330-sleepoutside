@@ -33,3 +33,9 @@ _BYU-Pathway Worldwide improves lives through access to spiritually based, onlin
 6. Test the deployed home page, all four product pages, cart (empty and multiple items), and checkout page. Checkout is a starter page, not a real payment system.
 
 The `dist` and `node_modules` folders are intentionally ignored. Build output includes the original runtime JSON and image files used by product and cart code.
+
+## Week 03 — Expand Inventory
+
+Copy `src/.env.sample` to `src/.env` locally. Set `VITE_SERVER_URL` to `https://wdd330-backend-osp8.onrender.com/` in Render's environment settings before rebuilding. The homepage links to four categories; listings and details use the course API. The existing checkout page remains a starter placeholder.
+
+Run `npm install`, `npm run format`, `npm run lint`, `npm test`, and `npm run build` before committing. Test each category, a product detail, and adding an item to the cart in the browser. Create your own initials-based `--individual3` branch, review the changes with your team, and follow the required Trello and pull request steps.
